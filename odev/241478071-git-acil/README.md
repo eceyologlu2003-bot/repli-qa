@@ -10,7 +10,7 @@ cd odev/241478071-git-acil
 cp .env.example .env            # (isteğe bağlı) OPENROUTER_API_KEY girerseniz LLM katmanı açılır
 python3 src/server.py           # -> http://localhost:8000
 ```
-**Windows:** `python3` yerine `python`, yol ayracı olarak `\\` kullanın (`python src\\server.py`). Klasör yalnızca PR dalında (`odev-241478071`) bulunur; klonladıysanız önce `git checkout odev-241478071`.
+**Windows:** `python3` yerine `python`, yol ayracı olarak `\` kullanın (`python src\server.py`). Klasör yalnızca PR dalında (`odev-241478071`) bulunur; klonladıysanız önce `git checkout odev-241478071`.
 
 Anahtar yoksa sistem **deterministik modda** çalışır (kural + güvenli fallback); LLM katmanı devre dışıdır.
 
