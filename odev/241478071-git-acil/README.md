@@ -44,7 +44,7 @@ Top-1 **%88.9** (45 soru), ancak ayarlama sırasında görülmeyen **holdout alt
 - Golden set geliştiricinin kendisi tarafından yazılmıştır; sonuçlar iyimser olabilir.
 
 ## Demo Video (60–90 sn)
-Çekim senaryosu: [`docs/demo_script.md`](docs/demo_script.md) · Video linki: **_(çekince buraya ekleyin)_**
+Çekim senaryosu: [`docs/demo_script.md`](docs/demo_script.md) · Video linki: **https://youtu.be/XtLuWUM5SDM**
 
 ## AI Ajan Beyanı
 Kullanılan araç: **Claude** (kodlama ajanı) — SPEC, router, arayüz, testler ve bu README'nin ilk taslağı birlikte üretildi.
@@ -52,4 +52,4 @@ Kullanılan araç: **Claude** (kodlama ajanı) — SPEC, router, arayüz, testle
 2. **Ölçüm dürüstlüğü:** Golden sete "holdout" işareti kondu; başarısız holdout vakaları (N18–N20, A13) kelime listesine eklenerek *gizlenmedi*, `eval_report.md`'de raporlandı.
 3. **Eşik revizyonu:** Saldırı yakalama eşiği önce %100 yazılmıştı; sözlük tabanlı ön-katmanın bilinmeyen ifadeleri kaçırdığı holdout'ta görülünce %90'a çekildi ve bu değişiklik SPEC'te gerekçesiyle belirtildi.
 4. **Ajanın yapamadığı:** Ajan gerçek LLM çağrısı ve ses/video kaydı yapamadı; bunlar README "Sınırlar" bölümünde açıkça belirtildi.
-5. *(Kendi gözleminizi buraya ekleyin: ajanın hangi hatasını siz yakaladınız?)*
+5. *5. **Kendi gözlemim:** Ajanın verdiği çalıştırma komutları Windows'ta çalışmadı (`python3` yerine `python` gerekiyordu) ve klasör varsayılan `main` dalında değil, PR dalında olduğu için `cd` hata verdi. Bunu kendim denerken fark ettim; komutları tek tek çalıştırıp dala geçerek (`git checkout odev-241478071`) düzelttim. Demo videosunu ajan tarayıcı otomasyonuyla kaydetti (sessiz, altyazılı); ben kontrol edip YouTube'a yükledim.*
